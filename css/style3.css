@@ -1,0 +1,367 @@
+@charset "utf-8";
+
+* {
+    padding: 0;
+    margin: 0;
+    background-color: #f5f1e8;
+}
+
+main {
+    width: 100%;
+    height: 100%;
+    background-color: #f5f1e8;
+}
+
+/* ---------------- header ---------------- */
+header {
+    width: 100%;
+    height: 100px;
+    background-color: #f5f1e8;
+}
+
+span1{
+    color: #5A3A1B;
+}
+.logoarea {
+    width: 1200px;
+    height: 100px;
+    margin: 0 auto;
+    /* 박스를 가운대로 오게 했습니다 */
+    display: flex;
+    /* logoarea 안에 있는 자식들을 flex로 만들어서 정렬를 더욱 쉽게 만들었습니다. */
+    align-items: center;
+    /* 안에 있는 것을 세로에서 가운대로 오게 만들었습니다. */
+    gap: 20px;
+    /* 사이사이 간격을 넓혔습니다. */
+    background-color: #F5F1E8;
+}
+
+
+.log{
+    width: 0px;
+
+}
+.search {
+    margin-left: 534px; 
+}
+
+.search input {
+    width: 470px;
+    height: 45px;
+    border: 1px solid #5A3A1B;
+    border-radius: 25px;
+    /* 모서리를 둥글게 만들었습니다. */
+    padding-left: 20px;
+    background-color: white;
+}
+
+.auth {
+    width: 100%;
+    height: 150px;
+    line-height: 150px;
+    /* margin: 0 auto; */
+    /* 박스를 가운대로 오게 했습니다 */
+    display: flex;
+    /* auth 안에 있는 자식들을 flex로 만들어서 정렬를 더욱 쉽게 만들었습니다. */
+    justify-content: right;
+    /* 가로에서 오른쪽 끝으로 가게 만들었습니다. */
+    gap: 12px;
+    /* 사이사이 간격을 넓혔습니다. */
+}
+
+.auth a {
+
+    text-decoration: none;
+    color: #5A3A1B;
+}
+
+/* ---------------- nav ---------------- */
+nav {
+    width: 100%;
+    height: 56px;
+    background-color: #f5f1e8;
+}
+
+nav .inner{
+    width: 1200px;
+    height: 56px;
+    margin: 0 auto;
+    /* 박스를 가운대로 오게 했습니다 */
+    display: flex;
+    /* inner 안에 있는 자식들을 flex로 만들어서 정렬를 더욱 쉽게 만들었습니다. */
+    /* align-items: center; */
+    /* 안에 있는 것을 세로에서 가운대로 오게 만들었습니다. */
+}
+.category {
+    /* width: 1200px; */
+
+    height: 56px;
+    line-height: 56px;
+    margin-left: 523px;
+}
+
+.category a {
+
+    /* 밑줄 없애기 위해 사용했습니다. */
+    font-size: 15px;
+    font-weight: 440;
+    text-decoration: none;
+    color: #5A3A1B;
+    padding: 15px;
+}
+/* -------------------------------------------------- */
+section {
+    width: 640px;
+    height: 100%;
+    margin: 0 auto;
+    /* 박스를 가운대로 오게 했습니다 */
+}
+
+/* -------------------------------------------------- */
+.name {
+    text-align: center;
+    padding: 35px;
+    margin-bottom: 20px;
+    font-size: 25px;
+    font-weight: 450;
+}
+
+/* -------------------- */
+.form_top {
+    text-align: right;
+    font-size: 12px;
+    margin-bottom: 10px;
+    color: #999;
+}
+
+.form_top span {
+    color: red;
+}
+
+/* -------------------- */
+.form_box {
+    border-top: 2px solid #000000;
+    /* border-bottom: 2px solid #000000; */
+    padding-top: 20px;
+}
+
+/* -------------------- */
+.form_row {
+    display: flex;
+    /* form_row 안에 있는 자식들을 flex로 만들어서 정렬를 더욱 쉽게 만들었습니다. */
+    align-items: center;
+    /* 안에 있는 것을 세로에서 가운대로 오게 만들었습니다. */
+    margin-bottom: 20px;
+}
+
+.form_row label {
+    width: 120px;
+    font-size: 14px;
+}
+
+.form_row label span {
+    color: red;
+}
+
+.form_row input {
+    width: 333px;
+    height: 45px;
+    padding: 0 15px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    background-color: white;
+    /* 모서리를 둥글게 만들었습니다. */
+}
+
+/* -------------------- */
+.email_box {
+    display: flex;
+    /* email_box 안에 있는 자식들을 flex로 만들어서 정렬를 더욱 쉽게 만들었습니다. */
+    gap: 10px;
+    /* 사이사이 거리를 넓혔습니다. */
+    width: 100%;
+    padding-left: 20px;
+}
+
+select {
+    width: 120px;
+    height: 45px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    /* 모서리를 둥글게 만들었습니다. */
+    text-align: center;
+}
+
+.box1 {
+    width: 120px;
+    height: 45px;
+    line-height: 45px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    /* 모서리를 둥글게 만들었습니다. */
+    color: #999;
+    font-size: 13px;
+    text-align: center;
+}
+
+/* -------------------- */
+.box2 {
+    width: 360px;
+    height: 45px;
+    line-height: 45px;
+    border: 1px solid #5A3A1B;
+    color: #5A3A1B;
+    border-radius: 5px;
+    /* 모서리를 둥글게 만들었습니다. */
+    text-align: center;
+    font-size: 15px;
+}
+
+.addr_wrap {
+    display: flex;
+    /* addr_wrap 안에 있는 자식들을 flex로 만들어서 정렬를 더욱 쉽게 만들었습니다. */
+    flex-direction: column;
+    /* 밑으로 내리는 방법을 몰라서 인터넷에 쳐서 썼습니다. */
+    gap: 8px;
+    /* 사이의 간격을 넓혔습니다. */
+}
+
+/* ------------- */
+.writing {
+    font-size: 12px;
+    color: #999;
+}
+
+/* ------------- */
+
+.gender {
+    display: flex;
+    /* gender 안에 있는 자식들을 flex로 만들어서 정렬를 더욱 쉽게 만들었습니다. */
+    align-items: center;
+    /* 세로에서 가운대로 오게 만들었습니다. */
+    gap: 10px;
+    /* 사이의 간격을 넓혔습니다. */
+}
+
+.gender input {
+    margin-right: 8px;
+    width: 25px;
+    background-color: white;
+
+}
+
+.gender label {
+    width: 80px;
+
+}
+
+/* ------------- */
+.birth {
+    display: flex;
+    /* birth 안에 있는 자식들을 flex로 만들어서 정렬를 더욱 쉽게 만들었습니다. */
+    align-items: center;
+    /* 세로에서 가운대로 오게 만들었습니다. */
+    gap: 10px;
+    /* 사이의 간격을 넓혔습니다. */
+}
+
+.birth input {
+    width: 72px;
+    height: 45px;
+    text-align: center;
+    background-color: white;
+}
+
+/* ------------- */
+.extra {
+    display: flex;
+     /* extra 안에 있는 자식들을 flex로 만들어서 정렬를 더욱 쉽게 만들었습니다. */
+    align-items: center;
+    /* 세로에서 가운대로 오게 만들었습니다. */
+}
+
+.extra input {
+    margin-right: 8px;
+    width: 25px;
+    background-color: white;
+}
+
+.extra label {
+    width: 150px;
+}
+
+/* -------------------------------------------------- */
+.accession{
+    width: 250px;
+    height: 50px;
+    line-height: 50px;
+    margin-left: 140px;
+    margin-top: 50px;
+    margin-bottom: 50px;
+    text-align: center;
+    color: white;
+    border-bottom: 1px solid #5A3A1B;
+    background-color: #5A3A1B;
+    border-radius: 5px;
+}
+
+footer {
+    width: 100%;
+    height: 100%;
+    background-color: #F5F1E8;
+    padding: 20px 0;
+    font-size: 13px;
+    color: #555;
+    
+}
+.a{
+    font-weight: 600;
+}
+.footer-inner {
+    width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    border-top: 2px solid #5A3A1B;
+}
+.guide{
+    color: #000;
+}
+.footer-left {
+    line-height: 1.8;
+}
+
+.copy {
+    margin-top: 10px;
+    font-size: 12px;
+    color: #888;
+}
+
+
+/* -------------------------------------------------- */
+.agree_wrap {
+    line-height: 30px;
+    margin-top: 30px;
+    padding: 20px;
+    border-radius: 10px;
+    background-color: #fffaf3;
+    border: 1px solid #d8cfc2;
+    font-size: 15px;
+}
+
+.agree_title {
+    font-size: 17px;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.agree_title span {
+    color: red;
+}
+
+
+.agree_wrap input{
+    margin-right: 8px;
+    accent-color: #5A3A1B;
+}

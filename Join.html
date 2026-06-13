@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="ko">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>회원가입-색담</title>
+    <link rel="icon" href="img/favicon.ico">
+    <link rel="stylesheet" href="css/style3.css">
+</head>
+
+<body>
+    <main>
+        <header>
+            <!-- <div class="top"></div> -->
+            <!-- -------------------------------------------------- -->
+            <div class="logoarea">
+                <div class="log">
+                    <a href="index.html">
+                        <img src="img/logo.png" alt="img" width="200" height="92">
+                    </a>
+                </div>
+                <!-- -------------------------- -->
+                <div class="search">
+                    <!-- input 안에 placeholder을 넣어 예시글자가 보이게 만들었습니다. -->
+                    <input type="text" placeholder="검색어를 입력해주세요">
+                </div>
+                <!-- -------------------------- -->
+                <div class="auth">
+                    <!-- 글자를 클릭하면 다른 화면으로 이동하게 만들었습니다. -->
+                    <a href="Join.html" class="Join">회원가입</a>
+                    <span1>|</span1>
+                    <a href="login.html" class="login">로그인</a>
+                </div>
+            </div>
+            <!-- -------------------------------------------------- -->
+        </header>
+        <nav>
+            <div class="inner">
+                <div class="category">
+                    <a href="index.html" class="index">홈</a>
+                    <a href="archive.html" class="index">색상 아카이브</a>
+                    <a href="story.html" class="index">전통 이야기</a>
+                    <a href="conjugation.html" class="index">색상 활용</a>
+                    <a href="data.html" class="index">자료실</a>
+                    <a href="introduction.html" class="index">사이트 소개</a>
+                </div>
+            </div>
+        </nav>
+        <section>
+            <!-- -------------------------------------------------- -->
+            <div class="join_wrap">
+                <div class="name">회원가입</div>
+                <div class="form_top">
+                    <span>*</span><label>필수입력사항</label>
+                </div>
+
+                <form class="form_box">
+                    <div class="form_row">
+                        <label for="name">이름<span>*</span></label>
+                        <input type="text" id="name" placeholder="이름을 입력해주세요" required minlength="2" maxlength="15">
+                    </div>
+
+                    <div class="form_row">
+                        <label for="userid">아이디<span>*</span></label>
+                        <input type="text" id="userid" placeholder="아이디를 입력해주세요" required minlength="4" maxlength="12">
+                    </div>
+
+                    <div class="form_row">
+                        <label for="password">비밀번호<span>*</span></label>
+                        <input type="password" id="password" placeholder="비밀번호를 입력해주세요" required minlength="8" maxlength="20">
+                    </div>
+
+                    <div class="form_row">
+                        <label for="passwordCheck">비밀번호확인<span>*</span></label>
+                        <input type="password" id="passwordCheck" placeholder="비밀번호를 한번 더 입력해주세요" required minlength="8" maxlength="20">
+                    </div>
+
+                    <div class="form_row">
+                        <label for="emailId">이메일<span>*</span></label>
+                        <div class="email_box">
+                            <input type="text" id="emailId" placeholder="이메일 아이디를 입력해주세요" required minlength="8" maxlength="30">
+                            <select id="emailDomain">
+                                <option value="">선택하기</option>
+                                <option value="사용이 안됩니다....">사용이 안됩니다....</option>
+                                <option value="naver.com">naver.com</option>
+                                <option value="gmail.com">gmail.com</option>
+                                <option value="hanmail.com">hanmail.com</option>
+                                <option value="kakao.com">kakao.com</option>
+                                <option value="daum.com">daum.com</option>
+                                <option value="hotmail.com">hotmail.com</option>
+                                <option value="yahoo.com">yahoo.com</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="form_row">
+                        <label for="phone">휴대폰<span>*</span></label>
+                        <div class="email_box">
+                            <input type="text" id="phone" placeholder="숫자만 입력해주세요." maxlength="11">
+                        </div>
+                    </div>
+
+                    <div class="form_row">
+                        <label>생년월일</label>
+                        <div class="birth">
+                            <input type="text" id="birthYear" placeholder="YYYY" maxlength="4">
+                            <span>/</span>
+                            <input type="text" id="birthMonth" placeholder="MM" maxlength="2">
+                            <span>/</span>
+                            <input type="text" id="birthDay" placeholder="DD" maxlength="2">
+                        </div>
+                    </div>
+
+                    <div class="form_row">
+                        <label>당신은 로봇입니까?</label>
+                        <div class="gender">
+                            <input type="radio" name="robot" value="yes" id="robotYes">
+                            <label for="robotYes">로봇 맞음</label>
+
+                            <input type="radio" name="robot" value="no" id="robotNo">
+                            <label for="robotNo">로봇 아님</label>
+                        </div>
+                    </div>
+
+                    <div class="agree_wrap">
+                        <p class="agree_title">이용약관동의 <span>*</span></p>
+
+                        <label>
+                            <input type="checkbox" id="agreeAll"> 전체 동의합니다.
+                        </label><br><br>
+
+                        <label>
+                            <input type="checkbox" class="agree"> 이용약관 동의 (필수)
+                        </label><br>
+                        <label>
+                            <input type="checkbox" class="agree"> 개인정보 수집·이용 동의 (필수)
+                        </label><br>
+                        <label>
+                            <input type="checkbox" class="agree"> 본인은 만 14세 이상입니다. (필수)
+                        </label>
+                    </div>
+                   
+                    <button type="submit" class="accession">가입하기</button>
+                </form>
+            </div>
+
+            <!-- -------------------------------------------------- -->
+        </section>
+        <footer>
+            <div class="footer-inner">
+                <div class="footer-left">
+                    <div class="a">(주)색담</div>
+                    <div>대표이사: 김동근 | 순천향대학교 컴퓨터 소프트웨어 공학과</div>
+                    <div>
+                        본 플랫폼은 한국의 아름다운 전통 색을 소개하는 플랫폼입니다. |
+                        <a href="introduction.html" class="guide">자세한 내용은 (사이트 소개)에서 확인해 주세요.</a>
+
+                    </div>
+                    <div class="copy">Copyright © SAEKDAM. All Rights Reserved.</div>
+                </div>
+            </div>
+        </footer>
+        <!-- -------------------------------------------------- -->
+    </main>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="js/script.js"></script>
+</body>
+
+</html>

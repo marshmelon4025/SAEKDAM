@@ -1,0 +1,446 @@
+@charset "utf-8";
+
+* {
+    padding: 0;
+    margin: 0;
+    background-color: #f5f1e8;
+}
+
+main {
+    width: 100%;
+    height: 100%;
+    background-color: #f5f1e8;
+}
+
+/* ---------------- header ---------------- */
+header {
+    width: 100%;
+    height: 100px;
+    background-color: #f5f1e8;
+}
+
+span1{
+    color: #5A3A1B;
+}
+.logoarea {
+    width: 1200px;
+    height: 100px;
+    margin: 0 auto;
+    /* 박스를 가운대로 오게 했습니다 */
+    display: flex;
+    /* logoarea 안에 있는 자식들을 flex로 만들어서 정렬를 더욱 쉽게 만들었습니다. */
+    align-items: center;
+    /* 안에 있는 것을 세로에서 가운대로 오게 만들었습니다. */
+    gap: 20px;
+    /* 사이사이 간격을 넓혔습니다. */
+    background-color: #F5F1E8;
+}
+
+
+.log{
+    width: 0px;
+
+}
+.search {
+    margin-left: 534px; 
+}
+
+.search input {
+    width: 470px;
+    height: 45px;
+    border: 1px solid #5A3A1B;
+    border-radius: 25px;
+    /* 모서리를 둥글게 만들었습니다. */
+    padding-left: 20px;
+    background-color: white;
+}
+
+.auth {
+    width: 100%;
+    height: 150px;
+    line-height: 150px;
+    /* margin: 0 auto; */
+    /* 박스를 가운대로 오게 했습니다 */
+    display: flex;
+    /* auth 안에 있는 자식들을 flex로 만들어서 정렬를 더욱 쉽게 만들었습니다. */
+    justify-content: right;
+    /* 가로에서 오른쪽 끝으로 가게 만들었습니다. */
+    gap: 12px;
+    /* 사이사이 간격을 넓혔습니다. */
+}
+
+.auth a {
+
+    text-decoration: none;
+    color: #5A3A1B;
+}
+
+/* ---------------- nav ---------------- */
+nav {
+    width: 100%;
+    height: 56px;
+    background-color: #f5f1e8;
+}
+
+nav .inner{
+    width: 1200px;
+    height: 56px;
+    margin: 0 auto;
+    /* 박스를 가운대로 오게 했습니다 */
+    display: flex;
+    /* inner 안에 있는 자식들을 flex로 만들어서 정렬를 더욱 쉽게 만들었습니다. */
+    /* align-items: center; */
+    /* 안에 있는 것을 세로에서 가운대로 오게 만들었습니다. */
+}
+.category {
+    /* width: 1200px; */
+
+    height: 56px;
+    line-height: 56px;
+    margin-left: 523px;
+}
+
+.category a {
+
+    /* 밑줄 없애기 위해 사용했습니다. */
+    font-size: 15px;
+    font-weight: 440;
+    text-decoration: none;
+    color: #5A3A1B;
+    padding: 15px;
+}
+/* ---------------- slider ---------------- */
+.slide {
+  width: 100%;
+  height: 450px;
+  position: relative;
+  overflow: hidden;
+  background-color: #f5f1e8;
+}
+
+.slide img {
+  width: 100%;
+  height: 450px;
+  position: absolute;
+ 
+  top: 0;
+  left: 100%;
+}
+
+.slide img:first-child {
+  left: 0;
+}
+
+/* ---------------- section ---------------- */
+section {
+    width: 100%;
+    height: 400px;
+    background-color: #f5f1e8;
+}
+
+section .inner {
+    width: 1317px;
+    margin: 0 auto;
+}
+
+.suggestion {
+    background-color: #F5F1E8;
+    display: flex;
+    align-items: center;
+
+}
+
+.letter {
+    width: 250px;
+    height: 120px;
+    margin-left: 80px;
+}
+
+.letter1 {
+    font-size: large;
+}
+
+.letter2 {
+    font-size: small;
+}
+
+
+.border_link {
+    text-decoration: none;
+    color: inherit;
+}
+
+
+.border1 {
+    width: 160px;
+    height: 120px;
+    text-align: center;
+    padding-top: 30px;
+    margin: 20px;
+    background-color: #2F5D50;
+    border: 2px solid #2F5D50;
+    color: white;
+    font-weight: 200;
+    border-radius: 15px;
+}
+
+
+.border2 {
+    width: 160px;
+    height: 120px;
+    text-align: center;
+    padding-top: 30px;
+    margin: 20px;
+    background-color: #8C2F2F;
+    border: 2px solid #8C2F2F;
+    color: white;
+    font-weight: 200;
+    border-radius: 15px;
+}
+
+.border3 {
+    width: 160px;
+    height: 120px;
+    text-align: center;
+    padding-top: 30px;
+    margin: 20px;
+    background-color: #C89B5E;
+    border: 2px solid #C89B5E;
+    color: white;
+    font-weight: 200;
+    border-radius: 15px;
+}
+
+.border4 {
+    width: 160px;
+    height: 120px;
+    text-align: center;
+    padding-top: 30px;
+    margin: 20px;
+    background-color: #1E3A5F;
+    border: 2px solid #1E3A5F;
+    color: white;
+    font-weight: 200;
+    border-radius: 15px;
+}
+
+.border5 {
+    width: 160px;
+    height: 120px;
+    text-align: center;
+    padding-top: 30px;
+    margin: 20px;
+    background-color: #4c4358;
+    border: 2px solid #4c4358;
+    color: white;
+    font-weight: 200;
+    border-radius: 15px;
+}
+
+.suggestion1 {
+    background-color: #F5F1E8;
+    display: flex;
+
+    align-items: center;
+}
+
+.lette {
+    width: 180px;
+    height: 120px;
+    margin-left: 80px;
+}
+
+.letter3 {
+    font-size: large;
+}
+
+.letter4 {
+    font-size: small;
+}
+
+.border11 {
+    width: 160px;
+    height: 120px;
+
+    padding-top: 30px;
+    margin: 20px;
+    background-color: #2F5D50;
+    border: 2px solid #2F5D50;
+    color: white;
+
+    font-weight: 200;
+    border-radius: 15px;
+}
+
+
+.border22 {
+    width: 160px;
+    height: 120px;
+
+    padding-top: 30px;
+    margin: 20px;
+    background-color: #8C2F2F;
+    border: 2px solid #8C2F2F;
+    color: white;
+    font-weight: 200;
+    border-radius: 15px;
+}
+
+.border33 {
+    width: 160px;
+    height: 120px;
+
+    padding-top: 30px;
+    margin: 20px;
+    background-color: #C89B5E;
+    border: 2px solid #C89B5E;
+    color: white;
+    font-weight: 200;
+    border-radius: 15px;
+}
+
+.border44 {
+    width: 160px;
+    height: 120px;
+
+    padding-top: 30px;
+    margin: 20px;
+    background-color: #1E3A5F;
+    border: 2px solid #1E3A5F;
+    color: white;
+    font-weight: 200;
+    border-radius: 15px;
+}
+
+.border55 {
+    width: 160px;
+    height: 120px;
+
+    padding-top: 30px;
+    margin: 20px;
+    background-color: #f3ecdd;
+    border: 2px solid #f3ecdd;
+    color: white;
+    font-weight: 200;
+    border-radius: 15px;
+}
+
+.border111 {
+    width: 160px;
+    height: 60px;
+
+    padding-top: 20px;
+    margin-left: -2px;
+    margin-top: 40px;
+    background-color: white;
+    border: 2px solid white;
+    color: black;
+    font-size: 13px;
+    gap: 12px;
+    border-bottom-left-radius: 15px;
+    border-bottom-right-radius: 15px;
+}
+
+span {
+    color: #c6c6c6;
+    background-color: white;
+}
+
+.border222 {
+    width: 160px;
+    height: 60px;
+
+    padding-top: 20px;
+    margin-left: -2px;
+    margin-top: 40px;
+    background-color: white;
+    border: 2px solid white;
+    color: black;
+    font-size: 13px;
+    gap: 12px;
+    border-bottom-left-radius: 15px;
+    border-bottom-right-radius: 15px;
+}
+
+.border333 {
+    width: 160px;
+    height: 60px;
+
+    padding-top: 20px;
+    margin-left: -2px;
+    margin-top: 40px;
+    background-color: white;
+    border: 2px solid white;
+    color: black;
+    font-size: 13px;
+    gap: 12px;
+    border-bottom-left-radius: 15px;
+    border-bottom-right-radius: 15px;
+}
+
+.border444 {
+    width: 160px;
+    height: 60px;
+
+    padding-top: 20px;
+    margin-left: -2px;
+    margin-top: 40px;
+    background-color: white;
+    border: 2px solid white;
+    color: black;
+    font-size: 13px;
+    gap: 12px;
+    border-bottom-left-radius: 15px;
+    border-bottom-right-radius: 15px;
+}
+
+.border555 {
+    width: 160px;
+    height: 60px;
+
+    padding-top: 20px;
+    margin-left: -2px;
+    margin-top: 40px;
+    background-color: white;
+    border: 2px solid white;
+    color: black;
+    font-size: 12px;
+    gap: 12px;
+    border-bottom-left-radius: 15px;
+    border-bottom-right-radius: 15px;
+}
+
+
+/* -------------------------------------------------- */
+footer {
+    width: 100%;
+    height: 100%;
+    background-color: #F5F1E8;
+    padding: 20px 0;
+    font-size: 13px;
+    color: #555;
+    
+}
+.a{
+    font-weight: 600;
+}
+.footer-inner {
+    width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    border-top: 2px solid #5A3A1B;
+}
+.guide{
+    color: #000;
+}
+.footer-left {
+    line-height: 1.8;
+}
+
+.copy {
+    margin-top: 10px;
+    font-size: 12px;
+    color: #888;
+}
